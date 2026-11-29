@@ -2289,6 +2289,24 @@
       ]
     },
     {
+      "key": "tv_back-026_feifan",
+      "name": "🍀┃非凡┃资源·1号VIP源",
+      "type": 1,
+      "api": "http://ffzy5.tv/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
+        "韩国剧",
+        "欧美剧",
+        "台湾剧",
+        "战争片",
+        "国产剧",
+        "大陆综艺"
+      ],
+      "hide": 1
+    },
+    {
       "key": "tv_back-023_csp_小胡",
       "name": "👒┃小胡┃资源┃·ok线路1",
       "type": 1,
@@ -2518,22 +2536,15 @@
       "filterable": 1
     },
     {
-      "key": "tv_back-012_feifan",
-      "name": "🍀┃非凡┃资源·二月红接口",
-      "type": 1,
-      "api": "http://ffzy5.tv/api.php/provide/vod",
+      "key": "tv_back-026_hjzhencai",
+      "name": "💖┃花卷┃4K💖·1号VIP源",
+      "type": 3,
+      "api": "csp_HjZhenCai",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "categories": [
-        "韩国剧",
-        "欧美剧",
-        "台湾剧",
-        "战争片",
-        "国产剧",
-        "大陆综艺"
-      ],
-      "hide": 1
+      "filterable": 0,
+      "ext": "{\"site\":\"https://www.hjzhencai.top,https://www.huanjuanwp.shop,https://www.aihuajuan.top\"}",
+      "jar": "http://118.89.172.248:8025/jar/tan2.php"
     },
     {
       "key": "tv_back-023_taopian",
@@ -2852,17 +2863,6 @@
       ]
     },
     {
-      "key": "tv_back-012_hjzhencai",
-      "name": "💖┃花卷┃4K💖·二月红接口",
-      "type": 3,
-      "api": "csp_HjZhenCai",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "{\"site\":\"https://www.hjzhencai.top,https://www.huanjuanwp.shop,https://www.aihuajuan.top\"}",
-      "jar": "http://118.89.172.248:8025/jar/tan.php"
-    },
-    {
       "key": "tv_pref-007_csp_DouDou",
       "name": "🔍聚玩盒子-本接口免费-🈲贩卖·小盒子",
       "type": 3,
@@ -2938,53 +2938,42 @@
       "jar": "http://home.jundie.top:81/jar/top98_1.jar"
     },
     {
-      "key": "tv_back-017_种子",
-      "name": "种子 • 4K·潇洒",
+      "key": "tv_back-026_JianSou",
+      "name": "💖┃简搜┃4K💖·1号VIP源",
       "type": 3,
-      "api": "csp_SeedHub",
+      "api": "csp_JianSou",
       "searchable": 1,
-      "quickSearch": 0,
+      "filterable": 0,
       "ext": {
-        "site": [
-          "https://seedog.cc",
-          "https://seeduck.cc",
-          "https://hubdog.cc"
-        ]
+        "site": "http://118.89.172.248:8000",
+        "type": 0,
+        "name": " 简搜"
       },
-      "timeout": 60,
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar"
+      "jar": "http://118.89.172.248:8025/jar/tan2.php"
     },
     {
-      "key": "tv_back-017_即刻",
-      "name": "即刻 • 4K·潇洒",
+      "key": "tv_back-026_ZhiZhenPanCms",
+      "name": "💖┃至臻┃4K💖·1号VIP源",
       "type": 3,
-      "api": "csp_Jike",
+      "api": "csp_PanCms",
       "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "style": {
-        "type": "list"
-      },
-      "timeout": 60,
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar"
+      "filterable": 1,
+      "ext": "{\"site\":[\"http://118.89.172.248:22776\"],\"name\":\"网盘CMS\"}",
+      "jar": "http://118.89.172.248:8025/jar/tan2.php"
     },
     {
-      "key": "tv_back-017_双星",
-      "name": "双星 • 4K·潇洒",
+      "key": "tv_back-026_Star2",
+      "name": "💖┃剧透┃4K💖·1号VIP源",
       "type": 3,
-      "api": "csp_ShuangXing",
+      "api": "csp_Star2",
       "searchable": 1,
-      "quickSearch": 0,
       "filterable": 0,
-      "style": {
-        "type": "list"
-      },
-      "timeout": 60,
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar"
+      "ext": "{\"site\":[\"https://1.star2.cn\"],\"name\":\"剧透社\"}",
+      "jar": "http://118.89.172.248:8025/jar/tan2.php"
     },
     {
-      "key": "360┃直连",
-      "name": "[412KB/s|2299ms|中] 360┃直连",
+      "key": "360┃资源",
+      "name": "[338KB/s|2245ms|中] 360┃资源",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod/",
       "searchable": 1,
@@ -2992,17 +2981,8 @@
       "filterable": 0
     },
     {
-      "key": "360",
-      "name": "[412KB/s|2811ms|中] 360",
-      "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "🦚360┃采集",
-      "name": "[406KB/s|2530ms|中] 🦚360┃采集",
+      "name": "[334KB/s|2688ms|中] 🦚360┃采集",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod?",
       "searchable": 1,
@@ -3011,7 +2991,7 @@
     },
     {
       "key": "360资源",
-      "name": "[400KB/s|2350ms|中] 360资源",
+      "name": "[331KB/s|2124ms|中] 360资源",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
@@ -3019,35 +2999,17 @@
       "filterable": 0
     },
     {
-      "key": "👖裤佬丨采集",
-      "name": "[6985KB/s|635ms|稳] 👖裤佬丨采集",
+      "key": "金鹰资源",
+      "name": "[8780KB/s|2058ms|稳] 金鹰资源",
       "type": 1,
-      "api": "https://api.wsyzy.net/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "第一┃资源",
-      "name": "[4861KB/s|548ms|稳] 第一┃资源",
-      "type": 1,
-      "api": "https://caiji.diyizy.net/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "奶香 | 采集",
-      "name": "[4047KB/s|486ms|稳] 奶香 | 采集",
-      "type": 1,
-      "api": "https://naixxzy.com/api.php/provide/vod/",
+      "api": "https://jyzyapi.com/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
       "key": "鸡坤 | 采集",
-      "name": "[3678KB/s|445ms|稳] 鸡坤 | 采集",
+      "name": "[7602KB/s|515ms|稳] 鸡坤 | 采集",
       "type": 1,
       "api": "https://jkunzyapi.com/api.php/provide/vod/",
       "searchable": 1,
@@ -3055,19 +3017,37 @@
       "filterable": 0
     },
     {
-      "key": "非凡┃镜像",
-      "name": "[3537KB/s|687ms|稳] 非凡┃镜像",
+      "key": "奶香 | 采集",
+      "name": "[6956KB/s|466ms|稳] 奶香 | 采集",
       "type": 1,
-      "api": "http://ffzy5.tv/api.php/provide/vod/",
+      "api": "https://naixxzy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "🎀红牛┃采集",
-      "name": "[3421KB/s|2660ms|稳] 🎀红牛┃采集",
+      "key": "👖裤佬丨采集",
+      "name": "[6301KB/s|300ms|稳] 👖裤佬丨采集",
       "type": 1,
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "api": "https://api.wsyzy.net/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "大奶子 | 采集",
+      "name": "[6227KB/s|317ms|稳] 大奶子 | 采集",
+      "type": 1,
+      "api": "https://apidanaizi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "采集视频3",
+      "name": "[5429KB/s|488ms|稳] 采集视频3",
+      "type": 1,
+      "api": "https://ikunzyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
