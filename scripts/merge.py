@@ -73,6 +73,28 @@ def dedup_values(items):
     return out
 
 
+PROMO_WORDS = ("公众号", "医工学习日志", "肥猫宝贝", "加群", "QQ群", "微信")
+
+
+def strip_promo(obj):
+    """递归清理订阅里的推广/广告文字（公众号字样等），不破坏结构。"""
+    if isinstance(obj, dict):
+        for k, v in list(obj.items()):
+            if isinstance(v, str) and any(w in v for w in PROMO_WORDS):
+                if k == "name":
+                    obj[k] = "源"
+                elif k in ("url", "ext"):
+                    obj[k] = v.split("?")[0]
+                else:
+                    obj[k] = ""
+            else:
+                strip_promo(v)
+    elif isinstance(obj, list):
+        for it in obj:
+            strip_promo(it)
+    return obj
+
+
 def load_upstream(offline=False):
     blobs = []
     if offline and SNAPSHOT.exists():
@@ -116,9 +138,9 @@ def main():
         rules += d.get("rules", [])
         hosts += d.get("hosts", [])
 
-    movie_sites = dedup(movie_sites)
-    parses = dedup(parses, "name")
-    lives = dedup(lives, "name")
+    movie_sites = strip_promo(dedup(movie_sites))
+    parses = strip_promo(dedup(parses, "name"))
+    lives = strip_promo(dedup(lives, "name"))
     doh = dedup_values(doh)
     rules = dedup_values(rules)
 
