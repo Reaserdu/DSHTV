@@ -359,7 +359,7 @@
       }
     },
     {
-      "name": "公众号：肥猫宝贝",
+      "name": "肥猫宝贝",
       "type": 1,
       "url": "http://json.84jia.com/home/api?type=ys&uid=335253&key=demprsyzBMQRVY0234&url=",
       "ext": {
@@ -3329,7 +3329,7 @@
     },
     {
       "name": "极直播电视(php)",
-      "url": "http://php.cqshushu.ggff.net/jzb.php?公众号【医工学习日志】",
+      "url": "http://php.cqshushu.ggff.net/jzb.php",
       "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     },
@@ -3359,7 +3359,7 @@
     },
     {
       "name": "88KQ",
-      "url": "http://php.cqshushu.ggff.net/kqt.php?公众号【医工学习日志】",
+      "url": "http://php.cqshushu.ggff.net/kqt.php",
       "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     },
